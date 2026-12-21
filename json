@@ -1,7 +1,1 @@
-{
-  "API_BASE_URL": "https://52.76.204.104",
-  "API_KEY": "a3CTitLRtxarYx1pgHYWITnuyljM6s12tp69oa92TjA=",
-  "CATALOG_BASE_URL": "https://raw.githubusercontent.com/steventoelay-cmd/movie-data/main/data",
-  "CATALOG_GITHUB_FALLBACK": "false",
-  "stream_fallback": "https://movies-stream.steventoelay.workers.dev/"
-}
+
